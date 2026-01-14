@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="halloworld/halloworld.vcxproj" Id="91801497-e7c0-469a-a21d-32bca8c4a616" />
+</Solution>
